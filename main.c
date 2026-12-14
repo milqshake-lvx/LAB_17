@@ -1,4 +1,4 @@
-#define _CRT_SECURE_NO_DEPRECATE
+п»ї#define _CRT_SECURE_NO_DEPRECATE
 #include <stdio.h>
 #include <stdlib.h>
 #include <locale.h>
@@ -7,10 +7,10 @@
 #define A 0
 #define B 2
 
-double* full_elements(double* ptr_array, int size); // заполнение массива значениями собственной функции
-double* calc_elements(double* ptr_array, int size); // обработка элементов массива (см. инд. вариант зад. 1.3 в лаб. 13)
-//и сформируйте новый массив, содержащий результат преобразования.
-int put_elements(double* ptr_array, int size); // печать элементов массива
+double* full_elements(double* ptr_array, int size); // Р·Р°РїРѕР»РЅРµРЅРёРµ РјР°СЃСЃРёРІР° Р·РЅР°С‡РµРЅРёСЏРјРё СЃРѕР±СЃС‚РІРµРЅРЅРѕР№ С„СѓРЅРєС†РёРё
+double* calc_elements(double* ptr_array, int size); // РѕР±СЂР°Р±РѕС‚РєР° СЌР»РµРјРµРЅС‚РѕРІ РјР°СЃСЃРёРІР° (СЃРј. РёРЅРґ. РІР°СЂРёР°РЅС‚ Р·Р°Рґ. 1.3 РІ Р»Р°Р±. 13)
+//Рё СЃС„РѕСЂРјРёСЂСѓР№С‚Рµ РЅРѕРІС‹Р№ РјР°СЃСЃРёРІ, СЃРѕРґРµСЂР¶Р°С‰РёР№ СЂРµР·СѓР»СЊС‚Р°С‚ РїСЂРµРѕР±СЂР°Р·РѕРІР°РЅРёСЏ.
+int put_elements(double* ptr_array, int size); // РїРµС‡Р°С‚СЊ СЌР»РµРјРµРЅС‚РѕРІ РјР°СЃСЃРёРІР°
 double func(double);
 double sum_three(double*, int);
 int find_max_after(double*, int);
@@ -21,11 +21,11 @@ int main() {
 	double* res_array;
 	int size;
 
-	setlocale(LC_CTYPE, ".utf-8");
+	setlocale(LC_CTYPE, "RUS");
 
-	printf("Введите размер динамического массива: ");
+	printf("Р’РІРµРґРёС‚Рµ СЂР°Р·РјРµСЂ РґРёРЅР°РјРёС‡РµСЃРєРѕРіРѕ РјР°СЃСЃРёРІР°: ");
 	if (scanf("%d", &size) < 1) {
-		printf("Ты ввёл неверное значение");
+		printf("РўС‹ РІРІС‘Р» РЅРµРІРµСЂРЅРѕРµ Р·РЅР°С‡РµРЅРёРµ");
 		return -1;
 	}
 
@@ -38,8 +38,8 @@ int main() {
 	full_elements(ptr_array, size);
 	res_array = calc_elements(ptr_array, size);
 	put_elements(res_array, size);
-	printf("Сумма 3 элементов после минимального: %lf\n", sum_three(res_array, size));
-	printf("Второй по величине различный элемент массива: %d", find_max_after(res_array, size));
+	printf("РЎСѓРјРјР° 3 СЌР»РµРјРµРЅС‚РѕРІ РїРѕСЃР»Рµ РјРёРЅРёРјР°Р»СЊРЅРѕРіРѕ: %lf\n", sum_three(res_array, size));
+	printf("Р’С‚РѕСЂРѕР№ РїРѕ РІРµР»РёС‡РёРЅРµ СЂР°Р·Р»РёС‡РЅС‹Р№ СЌР»РµРјРµРЅС‚ РјР°СЃСЃРёРІР°: %d", find_max_after(res_array, size));
 	
 	free(ptr_array);
 	free(res_array);
