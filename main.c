@@ -21,7 +21,7 @@ int main() {
 	double* res_array;
 	int size;
 
-	setlocale(LC_CTYPE, "RUS");
+	setlocale(LC_CTYPE, ".utf-8");
 
 	printf("¬ведите размер динамического массива: ");
 	if (scanf("%d", &size) < 1) {
