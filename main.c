@@ -64,7 +64,7 @@ int main() {
 		return -1;
 	}
 	res_array = temp;
-	put_elements(temp, new_size);
+	put_elements(res_array, new_size);
 
 	printf("\nПосле вставки -999\n");
 	res_array = put_number_after_last_neg(res_array, new_size);
